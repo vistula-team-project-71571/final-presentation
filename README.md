@@ -33,15 +33,6 @@ After watching this presentation, viewers will understand:
 - What AI agents and tool calling are
 - Authentication, Authorization and Secure Web Forms
 
-## Contents and Timestamps
-
-- `00:00` – Introduction & Overview
-- `MM:SS` – How to Run AI Models Locally
-- `MM:SS` – Building LLM-Powered Python Applications
-- `MM:SS` – AI Embeddings and Vector Databases
-- `MM:SS` – AI Agents and Tool Calling
-- `MM:SS` – Authentication, Authorization and Secure Web Forms & Conclusion
-
 ## References
 
 - [Vistula Team Project – IT Platform](https://vistula.devlabs.pl/index.html)
